@@ -1,3 +1,9 @@
+folder-color-switcher (1.7.3) adrien; urgency=medium
+
+  * l10n: Update translations
+
+ -- Clement Lefebvre <root@linuxmint.com>  Tue, 24 Nov 2026 16:10:57 +0000
+
 folder-color-switcher (1.7.2) adrien; urgency=medium
 
   * l10n: Update translations
